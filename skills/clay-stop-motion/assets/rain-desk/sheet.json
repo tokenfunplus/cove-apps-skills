@@ -1,0 +1,117 @@
+{
+  "title": "Rain Desk",
+  "description": "A frog in a yellow rain hat hesitates, then presses a red button. The needle wobbles and settles on a rain cloud.",
+  "fps": 12,
+  "poses": [
+    {
+      "src": "frames/pose-00.png",
+      "hold": 7,
+      "label": "On duty, waiting for a cloud"
+    },
+    {
+      "src": "frames/pose-01.png",
+      "hold": 4,
+      "label": "Glance at the button"
+    },
+    {
+      "src": "frames/pose-02.png",
+      "hold": 3,
+      "label": "Tilt head to judge the distance"
+    },
+    {
+      "src": "frames/pose-03.png",
+      "hold": 2,
+      "label": "Blink"
+    },
+    {
+      "src": "frames/pose-04.png",
+      "hold": 2,
+      "label": "Relax fingertips"
+    },
+    {
+      "src": "frames/pose-05.png",
+      "hold": 1,
+      "label": "Lift wrist"
+    },
+    {
+      "src": "frames/pose-06.png",
+      "hold": 4,
+      "label": "Hover for half a beat"
+    },
+    {
+      "src": "frames/pose-07.png",
+      "hold": 1,
+      "label": "Lower palm"
+    },
+    {
+      "src": "frames/pose-08.png",
+      "hold": 1,
+      "label": "Almost there"
+    },
+    {
+      "src": "frames/pose-09.png",
+      "hold": 1,
+      "label": "Fingertips touch the button",
+      "contact": true
+    },
+    {
+      "src": "frames/pose-10.png",
+      "hold": 1,
+      "label": "Button fully pressed"
+    },
+    {
+      "src": "frames/pose-11.png",
+      "hold": 1,
+      "label": "Hat brim dips one frame later"
+    },
+    {
+      "src": "frames/pose-12.png",
+      "hold": 2,
+      "label": "Needle overshoots"
+    },
+    {
+      "src": "frames/pose-13.png",
+      "hold": 2,
+      "label": "Open eyes"
+    },
+    {
+      "src": "frames/pose-14.png",
+      "hold": 1,
+      "label": "Spring pushes the button back up"
+    },
+    {
+      "src": "frames/pose-15.png",
+      "hold": 1,
+      "label": "Needle swings back"
+    },
+    {
+      "src": "frames/pose-16.png",
+      "hold": 2,
+      "label": "Check the gauge"
+    },
+    {
+      "src": "frames/pose-17.png",
+      "hold": 5,
+      "label": "Oh, rain again",
+      "caption": "You just missed the sun."
+    },
+    {
+      "src": "frames/pose-18.png",
+      "hold": 2,
+      "label": "Blink once",
+      "caption": "You just missed the sun."
+    },
+    {
+      "src": "frames/pose-19.png",
+      "hold": 3,
+      "label": "Look up at the viewer",
+      "caption": "You just missed the sun."
+    },
+    {
+      "src": "frames/pose-20.png",
+      "hold": 17,
+      "label": "End of forecast",
+      "caption": "You just missed the sun."
+    }
+  ]
+}
