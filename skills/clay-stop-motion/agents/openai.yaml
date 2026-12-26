@@ -1,0 +1,5 @@
+interface:
+  display_name: "Clay Stop Motion Studio"
+  short_description: "Design clay characters and interactive stop-motion scenes"
+  default_prompt: "Use $clay-stop-motion to design a vintage clay stop-motion mini app where a character completes a task with one weighty gesture while the controls stay responsive."
+  brand_color: "#9B4033"
